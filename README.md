@@ -31,7 +31,7 @@ Proyecto de consultoría en equipo en torno a un chatbot móvil.
 - **Mi rol:** asumí el rol de **Product Owner** bajo metodología **Scrum**.
 - **Tecnología:** Flutter.
 
-### Sistema de comandas para una cafetería - Bigger Ágil
+### Sistema a medida para una cafetería - Bigger Ágil
 
 Sistema a medida para el local: el pedido se toma por mesa y aparece al instante en la cocina.
 
