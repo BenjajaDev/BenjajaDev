@@ -22,7 +22,7 @@ App móvil con niveles, diccionario, juegos y práctica con la cámara, donde un
 - **Sin conexión:** los niveles y el diccionario funcionan sin internet.
 - **IA propia:** modelos entrenados para letras del alfabeto y para un primer grupo de señas con movimiento.
 - **Tecnologías:** React Native, Expo, React, TypeScript, Supabase, Python, FastAPI, MediaPipe y PyTorch.
-- **Estado:** en desarrollo.
+- **Estado:** en desarrollo, sitio en producción albergado en [www.senaplay.pages.dev](https://senaplay.pages.dev/); La aplicación móvil aún no está disponible para su uso.
 
 ### Sistema de comandas para una cafetería - Bigger Ágil
 
