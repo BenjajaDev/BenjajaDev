@@ -100,6 +100,6 @@ Maqueta funcional con carta por QR de mesa, pedido, programa de puntos y panel d
 ## Cómo trabajo
 
 - Pruebas automáticas y accesibilidad desde el inicio en los proyectos principales.
-- Trabajo en equipo con Scrum, también como Product Owner.
+- Trabajo en equipo con Scrum.
 - Documentación de la arquitectura y del despliegue junto al código.
 - En los proyectos recientes desarrollo con asistencia de IA (Claude Code) para automatizar procesos con agentes.
