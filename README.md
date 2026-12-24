@@ -15,7 +15,7 @@ Una app Android detecta beacons Bluetooth en un recinto y dice en voz alta dónd
 - **Tecnologías:** Kotlin, Jetpack Compose, React, TypeScript, Express, Prisma, PostgreSQL y Cloudflare Pages.
 - **Estado:** sitio en producción en [www.proyectosignal.cl](https://www.proyectosignal.cl); la app está en pruebas con beacons reales.
 
-### SeñaPlay · Aprender Lengua de Señas Chilena jugando
+### SeñaPlay · Practicar Lengua de Señas Chilena jugando
 
 App móvil con niveles, diccionario, juegos y práctica con la cámara, donde una inteligencia artificial reconoce las señas. Incluye un portal web para administrar el contenido. Antes se llamaba OratioLingo.
 
@@ -24,7 +24,7 @@ App móvil con niveles, diccionario, juegos y práctica con la cámara, donde un
 - **Tecnologías:** React Native, Expo, React, TypeScript, Supabase, Python, FastAPI, MediaPipe y PyTorch.
 - **Estado:** en desarrollo.
 
-### Sistema de comandas para una cafetería
+### Sistema de comandas para una cafetería - Bigger Ágil
 
 Sistema a medida para el local: el pedido se toma por mesa y aparece al instante en la cocina.
 
@@ -59,4 +59,4 @@ Prototipo con datos ficticios para registrar, asignar y seguir solicitudes de TI
 
 - Pruebas automáticas y accesibilidad desde el inicio en los proyectos principales.
 - Documentación de la arquitectura y del despliegue junto al código.
-- En los proyectos recientes desarrollo con asistencia de IA (Claude Code).
+- En los proyectos recientes desarrollo con asistencia de IA (Claude Code) para automatizar procesos con agentes.
