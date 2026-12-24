@@ -46,6 +46,7 @@ Sitio sobre neutralidad corporal con perspectiva de género, hecho para un proye
 
 - **Panel:** todas las secciones se editan sin tocar código, con roles e historial de cambios.
 - **Tecnologías:** React, TypeScript, Express, Prisma y PostgreSQL.
+- **Estado:** En producción albergado en: [www.tupuntoneutro.pages.dev](https://tupuntoneutro.pages.dev/)
 
 ### SIGA-TI · Gestión de solicitudes de soporte
 
